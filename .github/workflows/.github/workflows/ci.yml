@@ -12,8 +12,8 @@ jobs:
     runs-on: ubuntu-latest
 
     steps:
-      - name: Checkout code
-        uses: actions/checkout@v4
+      - name: Checkout Code
+        uses: actions/checkout@v5
 
       - name: Setup Java
         uses: actions/setup-java@v5
@@ -24,5 +24,5 @@ jobs:
       - name: Compile Java
         run: javac Student.java
 
-      - name: Run Program
+      - name: Run Java Program
         run: java Student
